@@ -1,0 +1,14 @@
+package com.paypilot;
+
+import org.springframework.boot.SpringApplication;
+
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.scheduling.annotation.EnableScheduling;
+@EnableScheduling
+@SpringBootApplication
+public class PaypilotApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(PaypilotApplication.class, args);
+        System.out.println("Apllication is running..");
+    }
+}
